@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>قيّم | QAYEM — منصة تعليمية ذكية للتعلم والتقييم</title>
+  <meta
+    name="description"
+    content="قيّم (QAYEM) منصة تعليمية مصرية ذكية تساعد الطلاب على التعلم والاختبارات الذكية ومتابعة مستواهم الدراسي بطريقة أسهل وأكثر تطورًا."
+  />
+  <meta
+    name="keywords"
+    content="قيّم, QAYEM, منصة تعليمية, اختبارات ذكية, تعليم إلكتروني, متابعة الأداء الدراسي, مصر"
+  />
+  <meta name="theme-color" content="#04231B" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:site_name" content="قيّم | QAYEM" />
+  <meta property="og:title" content="قيّم | QAYEM — مستقبلك يبدأ من هنا" />
+  <meta
+    property="og:description"
+    content="منصة تعليمية ذكية تساعد الطلاب على التعلم والتقييم ومتابعة مستواهم الدراسي بطريقة أسهل وأكثر تطورًا."
+  />
+  <meta property="og:url" content="https://qayem-nine.vercel.app/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="قيّم | QAYEM — مستقبلك يبدأ من هنا" />
+  <meta
+    name="twitter:description"
+    content="منصة تعليمية ذكية تساعد الطلاب على التعلم والتقييم ومتابعة مستواهم الدراسي بطريقة أسهل وأكثر تطورًا."
+  />
+
+  <!-- Google Fonts: Cairo & IBM Plex Sans Arabic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2304231B'/%3E%3Cpath d='M32 14L48 23V41L32 50L16 41V23L32 14Z' stroke='%23D4AF37' stroke-width='3.5' fill='none'/%3E%3Cpath d='M25 32L30 37L40 26' stroke='%23F3E2A0' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="قيّم | QAYEM - الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 3L27.2583 9.5V22.5L16 29L4.74167 22.5V9.5L16 3Z" stroke="url(#gold-grad)" stroke-width="2.2" />
+            <path d="M11.5 16.5L14.5 19.5L21 12.5" stroke="#F3E2A0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="gold-grad" x1="4" y1="3" x2="28" y2="29" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#F3E2A0" />
+                <stop offset="1" stop-color="#D4AF37" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-ar">قيّم</span>
+          <span class="brand-sep" aria-hidden="true">|</span>
+          <span class="brand-en" lang="en" dir="ltr">QAYEM</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="فتح القائمة"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">الرئيسية</a></li>
+          <li><a href="#video" class="nav-link">الفيديو التعريفي</a></li>
+          <li><a href="#features" class="nav-link">المميزات</a></li>
+          <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+        </ul>
+        <a
+          href="https://qayem-nine.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold btn-sm nav-cta"
+        >
+          ابدأ الآن
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-grid-pattern"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>منصة تعليمية مصرية ذكية</span>
+          </div>
+
+          <h1 class="hero-title">
+            مستقبلك يبدأ من هنا مع <span class="text-gold-gradient">قيّم</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            منصة تعليمية ذكية تساعد الطلاب على التعلم والتقييم ومتابعة مستواهم الدراسي بطريقة أسهل وأكثر تطورًا.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://qayem-nine.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-gold btn-lg"
+            >
+              <span>ابدأ رحلتك الآن</span>
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12H5" />
+                <path d="M12 19l-7-7 7-7" />
+              </svg>
+            </a>
+
+            <a
+              href="https://youtube.com/shorts/Lxt8uKTl_SA?feature=share"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass btn-lg"
+            >
+              <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="6 3 20 12 6 21 6 3" />
+              </svg>
+              <span>شاهد الفيديو التعريفي</span>
+            </a>
+          </div>
+
+          <div class="hero-trust" aria-label="مميزات سريعة">
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+              <span>تقييم دقيق وفوري</span>
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 3v18h18" />
+                <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" />
+              </svg>
+              <span>تقارير أداء شاملة</span>
+            </div>
+            <div class="trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+              <span>للطالب والمعلم</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Educational Visual Dashboard Mockup -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-card visual-main">
+            <div class="visual-card-header">
+              <div class="visual-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="visual-tag">لوحة متابعة الطالب</span>
+            </div>
+
+            <div class="visual-score-row">
+              <div class="score-ring">
+                <svg viewBox="0 0 80 80" width="76" height="76">
+                  <circle cx="40" cy="40" r="34" stroke="rgba(255,255,255,0.1)" stroke-width="6" fill="none" />
+                  <circle cx="40" cy="40" r="34" stroke="#D4AF37" stroke-width="6" stroke-dasharray="213.6" stroke-dashoffset="32" stroke-linecap="round" fill="none" transform="rotate(-90 40 40)" />
+                </svg>
+                <span class="score-value" dir="ltr">92%</span>
+              </div>
+              <div class="score-info">
+                <span class="score-label">متوسط الأداء العام</span>
+                <strong class="score-status">مستوى متقدم ومستقر</strong>
+                <span class="score-trend">+14% مقارنة بالشهر الماضي</span>
+              </div>
+            </div>
+
+            <div class="visual-bars">
+              <div class="bar-item">
+                <div class="bar-label">
+                  <span>الاختبارات الذكية</span>
+                  <span dir="ltr">95%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 95%"></div></div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label">
+                  <span>إتقان المفاهيم</span>
+                  <span dir="ltr">88%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 88%"></div></div>
+              </div>
+              <div class="bar-item">
+                <div class="bar-label">
+                  <span>سرعة الإنجاز</span>
+                  <span dir="ltr">90%</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 90%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="visual-card visual-float-top">
+            <div class="float-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+              </svg>
+            </div>
+            <div>
+              <span class="float-title">تقييم ذكي فوري</span>
+              <span class="float-sub">تحليل نقاط القوة والضعف</span>
+            </div>
+          </div>
+
+          <div class="visual-card visual-float-bottom">
+            <div class="float-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+              </svg>
+            </div>
+            <div>
+              <span class="float-title">بيئة تعليمية متكاملة</span>
+              <span class="float-sub">تواصل مباشر بين الطالب والمعلم</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Presentation Section -->
+    <section class="section video-section" id="video">
+      <div class="container video-layout">
+        <div class="video-copy reveal">
+          <span class="section-eyebrow">جولة داخل المنصة</span>
+          <h2 class="section-title">اكتشف منصة قيّم</h2>
+          <p class="section-subtitle">
+            شاهد كيف تجعل قيّم رحلتك التعليمية أكثر سهولة وذكاءً.
+          </p>
+
+          <ul class="video-highlights">
+            <li>
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>عرض واضح لتجربة الاختبارات الذكية وتصحيحها الفوري</span>
+            </li>
+            <li>
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>متابعة دقيقة لمستوى الطالب وتقارير التطور الدراسي</span>
+            </li>
+            <li>
+              <span class="highlight-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span>تصميم سلس وسريع يناسب الهواتف وأجهزة الكمبيوتر</span>
+            </li>
+          </ul>
+
+          <div class="video-cta-wrap">
+            <a
+              href="https://qayem-nine.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-emerald"
+            >
+              جرّب المنصة الآن
+            </a>
+          </div>
+        </div>
+
+        <div class="video-showcase reveal">
+          <div class="video-frame-outer">
+            <div class="video-frame-inner">
+              <iframe
+                src="https://www.youtube.com/embed/Lxt8uKTl_SA?rel=0"
+                title="فيديو تعريفي لمنصة قيّم التعليمية"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow">لماذا قيّم؟</span>
+          <h2 class="section-title">كل ما تحتاجه لتجربة تعليمية متكاملة</h2>
+          <p class="section-subtitle">
+            أدوات ذكية مصممة بعناية لرفع كفاءة التعلم والتقييم لكل من الطالب والمعلم.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4" />
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+              </svg>
+            </div>
+            <h3 class="feature-title">الاختبارات الذكية</h3>
+            <p class="feature-desc">
+              اختبارات متنوعة تساعد على قياس مستوى الطالب بدقة.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18" />
+                <path d="M18 17V9" />
+                <path d="M13 17V5" />
+                <path d="M8 17v-3" />
+              </svg>
+            </div>
+            <h3 class="feature-title">متابعة الأداء</h3>
+            <p class="feature-desc">
+              تقارير ونتائج تساعد الطالب على معرفة نقاط القوة والضعف.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg>
+            </div>
+            <h3 class="feature-title">تجربة تعليمية متطورة</h3>
+            <p class="feature-desc">
+              واجهة سهلة وتجربة استخدام مصممة لتناسب الطلاب والمعلمين.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3 class="feature-title">للطلاب والمعلمين</h3>
+            <p class="feature-desc">
+              بيئة تعليمية متكاملة تربط بين الطالب والمعلم.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & WhatsApp Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <div class="contact-content">
+            <span class="section-eyebrow eyebrow-light">الدعم والتواصل المباشر</span>
+            <h2 class="contact-title">نحن هنا لمساعدتك</h2>
+            <p class="contact-desc">
+              لو عندك أي استفسار أو واجهتك أي مشكلة أثناء استخدام المنصة، تواصل معنا مباشرة.
+            </p>
+
+            <div class="contact-actions">
+              <a
+                href="https://wa.me/201022957599?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%82%D9%8A%D9%91%D9%85%20%D9%88%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-lg js-whatsapp-link"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2C6.511 2 2.025 6.486 2.025 12.006c0 1.766.462 3.49 1.339 5.012L2 22l5.107-1.339a9.974 9.974 0 0 0 4.924 1.298h.004c5.518 0 10.004-4.486 10.004-10.005C22.039 6.486 17.551 2 12.031 2zm5.818 14.22c-.244.687-1.423 1.312-1.954 1.394-.493.075-1.12.106-1.81-.114-.42-.134-.96-.315-1.648-.612-2.893-1.248-4.783-4.16-4.927-4.353-.144-.192-1.175-1.563-1.175-2.981 0-1.418.742-2.115 1.006-2.404.264-.289.576-.361.768-.361.192 0 .384.002.552.01.177.008.414-.067.648.494.244.588.832 2.028.904 2.172.072.144.12.313.024.505-.096.192-.144.313-.288.481-.144.168-.303.376-.432.505-.144.144-.294.301-.126.589.168.288.747 1.233 1.605 1.997 1.104.985 2.034 1.29 2.322 1.434.288.144.456.12.624-.072.168-.192.72-.841.912-1.13.192-.288.384-.24.648-.144.264.096 1.68.793 1.968.937.288.144.48.216.552.337.072.12.072.696-.172 1.383z" />
+                </svg>
+                <span>تواصل عبر واتساب</span>
+              </a>
+
+              <a
+                href="https://qayem-nine.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-glass btn-lg"
+              >
+                <span>زيارة المنصة</span>
+              </a>
+            </div>
+
+            <div class="contact-meta">
+              <span>رقم واتساب الدعم:</span>
+              <a
+                href="https://wa.me/201022957599?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%82%D9%8A%D9%91%D9%85%20%D9%88%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="phone-badge js-whatsapp-link"
+                dir="ltr"
+              >
+                +20 102 295 7599
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand footer-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 3L27.2583 9.5V22.5L16 29L4.74167 22.5V9.5L16 3Z" stroke="#D4AF37" stroke-width="2.2" />
+                <path d="M11.5 16.5L14.5 19.5L21 12.5" stroke="#F3E2A0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-ar">قيّم</span>
+              <span class="brand-sep" aria-hidden="true">|</span>
+              <span class="brand-en" lang="en" dir="ltr">QAYEM</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            منصة تعليمية مصرية ذكية تهدف إلى تمكين الطلاب والمعلمين عبر اختبارات دقيقة وتقارير أداء متطورة.
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <h3 class="footer-heading">روابط سريعة</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">الرئيسية</a></li>
+            <li><a href="#features">المميزات</a></li>
+            <li><a href="#video">الفيديو التعريفي</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h3 class="footer-heading">المنصة والدعم</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="https://qayem-nine.vercel.app/" target="_blank" rel="noopener noreferrer">
+                الموقع الرسمي للمنصة
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://wa.me/201022957599?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%82%D9%8A%D9%91%D9%85%20%D9%88%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="js-whatsapp-link"
+              >
+                الدعم عبر واتساب (<span dir="ltr">+201022957599</span>)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright" dir="ltr">
+          &copy; <span id="current-year">2026</span> QAYEM. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/201022957599?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%82%D9%8A%D9%91%D9%85%20%D9%88%D8%A3%D8%AD%D8%AA%D8%A7%D8%AC%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp js-whatsapp-link"
+    aria-label="تواصل معنا عبر واتساب"
+    title="تواصل معنا عبر واتساب"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2C6.511 2 2.025 6.486 2.025 12.006c0 1.766.462 3.49 1.339 5.012L2 22l5.107-1.339a9.974 9.974 0 0 0 4.924 1.298h.004c5.518 0 10.004-4.486 10.004-10.005C22.039 6.486 17.551 2 12.031 2zm5.818 14.22c-.244.687-1.423 1.312-1.954 1.394-.493.075-1.12.106-1.81-.114-.42-.134-.96-.315-1.648-.612-2.893-1.248-4.783-4.16-4.927-4.353-.144-.192-1.175-1.563-1.175-2.981 0-1.418.742-2.115 1.006-2.404.264-.289.576-.361.768-.361.192 0 .384.002.552.01.177.008.414-.067.648.494.244.588.832 2.028.904 2.172.072.144.12.313.024.505-.096.192-.144.313-.288.481-.144.168-.303.376-.432.505-.144.144-.294.301-.126.589.168.288.747 1.233 1.605 1.997 1.104.985 2.034 1.29 2.322 1.434.288.144.456.12.624-.072.168-.192.72-.841.912-1.13.192-.288.384-.24.648-.144.264.096 1.68.793 1.968.937.288.144.48.216.552.337.072.12.072.696-.172 1.383z" />
+    </svg>
+    <span class="floating-whatsapp-label">تواصل واتساب</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
