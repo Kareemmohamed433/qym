@@ -805,10 +805,281 @@ button {
 }
 
 /* ==========================================================================
+   Subscription & Payment Section
+   ========================================================================== */
+.subscription-section {
+  background: var(--white);
+}
+
+.payment-methods-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.payment-card {
+  background: linear-gradient(160deg, var(--emerald-deep) 0%, #053528 100%);
+  color: var(--white);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.payment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(243, 226, 160, 0.65);
+}
+
+.payment-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.payment-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.payment-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(212, 175, 55, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: var(--gold-light);
+  flex-shrink: 0;
+}
+
+.payment-name {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.25;
+}
+
+.payment-method-note {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.74);
+  margin-top: 2px;
+}
+
+.payment-badge {
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  background: rgba(212, 175, 55, 0.14);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  padding: 4px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.payment-number-box {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.payment-number-label {
+  display: block;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 8px;
+}
+
+.payment-number-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.payment-number {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--gold-light);
+  font-variant-numeric: tabular-nums;
+  user-select: all;
+}
+
+.btn-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: rgba(212, 175, 55, 0.16);
+  color: var(--gold-light);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: background-color var(--transition), transform var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.btn-copy:hover {
+  background: var(--gold);
+  color: var(--emerald-deep);
+  border-color: var(--gold);
+}
+
+.btn-copy.copied {
+  background: var(--whatsapp);
+  border-color: var(--whatsapp);
+  color: var(--white);
+}
+
+.copy-status-live {
+  text-align: center;
+  min-height: 24px;
+  margin-top: 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--emerald-dark);
+}
+
+/* Subscription Steps */
+.steps-wrapper {
+  margin-top: 44px;
+}
+
+.steps-heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  font-weight: 800;
+  color: var(--emerald-deep);
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.step-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 20px 18px;
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.step-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(212, 175, 55, 0.55);
+  box-shadow: var(--shadow-sm);
+}
+
+.step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+  color: var(--emerald-deep);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.step-text {
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.96rem;
+  line-height: 1.65;
+}
+
+/* Important Notice Card */
+.payment-notice-card {
+  margin-top: 40px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.11) 0%, rgba(6, 78, 59, 0.06) 100%);
+  border: 1.5px solid rgba(212, 175, 55, 0.55);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.notice-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(212, 175, 55, 0.22);
+  color: var(--emerald-deep);
+  border: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+.notice-title {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--emerald-deep);
+  margin-bottom: 10px;
+}
+
+.notice-text {
+  color: var(--text-main);
+  font-size: 0.98rem;
+  line-height: 1.8;
+  margin-bottom: 8px;
+}
+
+.notice-text:last-child {
+  margin-bottom: 0;
+}
+
+.notice-text-highlight {
+  font-weight: 700;
+  color: var(--emerald-dark);
+}
+
+.notice-action {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.notice-action .btn {
+  width: 100%;
+}
+
+/* ==========================================================================
    Contact & WhatsApp Section
    ========================================================================== */
 .contact-section {
-  background: var(--white);
+  background: var(--bg-soft);
 }
 
 .contact-card {
@@ -1011,6 +1282,18 @@ button {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .payment-methods-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .notice-action .btn {
+    width: auto;
+  }
+
   .footer-grid {
     grid-template-columns: 1.4fr 1fr 1fr;
   }
@@ -1115,6 +1398,16 @@ button {
   .video-layout {
     grid-template-columns: 1.05fr 0.95fr;
     gap: 64px;
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .payment-notice-card {
+    grid-template-columns: auto 1fr auto;
+    padding: 32px 34px;
+    gap: 24px;
   }
 
   .contact-card {
